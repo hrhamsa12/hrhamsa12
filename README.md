@@ -125,21 +125,21 @@ Lets users ask questions in plain English and converts them into SQL queries tha
 
 ---
 
-## 🍲 [Food Recipe Management System](https://github.com/Hamsahr/Food_recipes)
+## 🍲 [Food Recipe Management System](https://github.com/hrhamsa12/Food_recipes)
 Application to store, organize and manage food recipes.
 
 **Tech:** Python
 
 ---
 
-## 🏥 [MediFlow AI](https://github.com/Hamsahr/mediflow-ai)
+## 🏥 [MediFlow AI](https://github.com/hrhamsa12/mediflow-ai)
 AI-based healthcare workflow project.
 
 **Tech:** JavaScript
 
 ---
 
-## 🌐 [Web Scraping](https://github.com/Hamsahr/webscrapping)
+## 🌐 [Web Scraping](https://github.com/hrhamsa12/webscrapping)
 Notebooks for collecting and cleaning data from websites for analysis.
 
 **Tech:** Python • Jupyter
@@ -150,11 +150,11 @@ Notebooks for collecting and cleaning data from websites for analysis.
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Hamsahr&theme=github-dark-blue&hide_border=true&border_radius=10)
+![GitHub Streak](https://streak-stats.demolab.com?user=hrhamsa12&theme=github-dark-blue&hide_border=true&border_radius=10)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Hamsahr&theme=github-dark&hide_border=true&radius=16)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hrhamsa12&theme=github-dark&hide_border=true&radius=16)
 
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hamsahr&theme=github_dark)
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hrhamsa12&theme=github_dark)
 
 </div>
 
@@ -187,7 +187,7 @@ Notebooks for collecting and cleaning data from websites for analysis.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hamsa-h-r-973952268)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail)](mailto:hrhamsa12@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Hamsahr)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/hrhamsa12)
 
 ---
 
